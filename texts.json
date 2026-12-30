@@ -1,0 +1,242 @@
+{
+ "DEFAULTS": {
+  "solo_enabled": "1",
+  "team_enabled": "1",
+  "auction_enabled": "0",
+  "lobby_seconds": "120",
+  "min_players": "2",
+  "max_players": "20",
+  "extend_max": "300",
+  "spell_options": "1,3,6",
+  "spam_ask": "1",
+  "spam_default": "0",
+  "response_seconds": "30",
+  "warn_seconds": "10",
+  "timeout_penalty": "6",
+  "ban_minutes": "4",
+  "bowler_penalty_policy": "ledger",
+  "btn_play": "🎮 Play Zone",
+  "btn_support": "🆘 Support",
+  "btn_addgroup": "➕ Add To Your Group",
+  "btn_solo": "🏏 Solo Mode",
+  "btn_team": "👥 Team Mode",
+  "btn_auction": "🔨 Auction",
+  "support_url": "",
+  "welcome_cooldown_min": "60",
+  "maintenance": "0",
+  "start_ovr": "25",
+  "start_tier": "Academy",
+  "start_title": "Rising Star",
+  "start_type": "Reliable Batter",
+  "start_level": "1",
+  "start_xp": "0",
+  "start_gems": "225",
+  "xp_level_base": "900",
+  "xp_level_step": "100",
+  "ovr_per_level": "1",
+  "xp_participation": "50",
+  "xp_per_run": "1",
+  "xp_per_wicket": "20",
+  "xp_win": "100",
+  "gems_participation": "10",
+  "gems_win": "25",
+  "gems_motm": "15",
+  "gems_orange": "10",
+  "gems_purple": "10",
+  "log_retention_days": "90",
+  "team_lobby_seconds": "60",
+  "team_reopen_seconds": "60",
+  "team_max_players": "12",
+  "team_min_players": "2",
+  "team_over_options": "2,5,10,15,20",
+  "team_max_overs": "50",
+  "team_spam_ask": "1",
+  "team_spam_default": "0",
+  "team_max_bowler_overs": "0",
+  "team_partnership_milestone": "50",
+  "team_idle_minutes": "15",
+  "team_host_override": "1",
+  "team_host_set_captain": "1"
+ },
+ "EVENTS": {
+  "welcome_private": "🏏 <b>WELCOME TO OMNI CRICKET!</b>\n━━━━━━━━━━━━━━━━━━\nWelcome, {first_name}!\nYour cricket journey begins here.\n\nPlay matches, build your career, earn XP, collect gems and become a cricket legend.\n\nChoose an option below.",
+  "welcome_group": "🏏 <b>OMNI CRICKET</b>\n━━━━━━━━━━━━━━━━━━\nPick a game mode to begin!",
+  "lobby_open": "👤 <b>𝗦𝗢𝗟𝗢 𝗠𝗢𝗗𝗘 𝗦𝗘𝗟𝗘𝗖𝗧𝗘𝗗</b>\n────┈┄┄╌╌╌╌┄┄┈────\n📢 Join using /joingame\n📤 Leave using /leavegame\n\n🧑‍💻 Host: {host}\n🎯 Deliveries per bowler: {spell_size}\n🛡 Spam-Free: {spam}\n\n🧑‍💻 Host can add/remove players.\n⏳ Lobby closes in {lobby_minutes}.\n⚡ Minimum {min_players} players required.\n\n🔧 Admin commands: /extend 30 | /forcestart",
+  "match_start": "🏏 <b>𝗦𝗢𝗟𝗢 𝗖𝗥𝗜𝗖𝗞𝗘𝗧 𝗕𝗘𝗚𝗜𝗡𝗦!</b>\n────┈┄┄╌╌╌╌┄┄┈────\n👥 Players: {player_count}\n🏏 First Batter: {batter}\n⚾ First Bowler: {bowler}\n────┈┄┄╌╌╌╌┄┄┈────\n🎯 {spell_size} deliveries per spell\n🛡 Spam-Free: {spam}\n\n<b>Same number = OUT!</b>",
+  "batting_intro": "🏏 {batter} takes guard at the crease!",
+  "delivery": "🏟️ <b>𝗦𝗢𝗟𝗢 𝗗𝗘𝗟𝗜𝗩𝗘𝗥𝗬</b>\n────┈┄┄╌╌╌╌┄┄┈────\n🎯 Bowler {bowler_tag} is bowling to {batter_tag}.\n\n📩 Bowler, check your PM to deliver!\n\nBall: {current_ball}/{spell_size}",
+  "ball_delivered": "⚾ <b>BALL DELIVERED!</b>\n🎯 Spell Ball: {current_ball}/{spell_size}\n\n🏏 Batter {batter_tag}, send your shot (1–6) in the group!",
+  "new_batter": "🏏 <b>NEW BATTER ON THE CREASE!</b>\nWelcome {player} to the crease!\n🎯 Ready to face the next delivery?",
+  "new_bowler": "⚾ <b>NEW BOWLER ON THE CREASE!</b>\n🎯 {player} is ready to bowl!\n🏏 Batter: {batter}",
+  "final_scorecard": "{scorecard}",
+  "run_1": "🏏 {batter_tag} — <b>1 run</b>\n💬 {commentary}",
+  "run_2": "🏏 {batter_tag} — <b>2 runs</b>\n💬 {commentary}",
+  "run_3": "🏏 {batter_tag} — <b>3 runs</b>\n💬 {commentary}",
+  "run_4": "💥 <b>FOUR!</b> — {batter_tag}\n💬 {commentary}",
+  "run_5": "🏏 {batter_tag} — <b>5 runs</b>\n💬 {commentary}",
+  "run_6": "🚀 <b>SIX!</b> — {batter_tag}\n💬 {commentary}",
+  "out": "☝️ <b>OUT!</b> {batter_tag} is dismissed by {bowler_tag}\n💬 {commentary}\n📊 Final: {batter_runs} ({batter_balls})",
+  "achv_fifty": "🎉 <b>FIFTY!</b> {player} reaches 50 runs!",
+  "achv_century": "💯 <b>CENTURY!</b> {player} reaches 100 runs!",
+  "achv_hattrick": "🎩 <b>HAT-TRICK!</b> {player} takes three wickets in a row!",
+  "achv_w3": "🔥 <b>3-WICKET HAUL</b> for {player}!",
+  "achv_w4": "🔥🔥 <b>4-WICKET HAUL</b> for {player}!",
+  "achv_w5": "🔥🔥🔥 <b>5-WICKET HAUL</b> for {player}!",
+  "award_orange": "🟠 <b>ORANGE CAP</b>\n🎊 {player} — {runs} runs",
+  "award_purple": "🟣 <b>PURPLE CAP</b>\n🎊 {player} — {wickets} wickets",
+  "award_motm": "🏅 <b>MAN OF THE MATCH</b>\n🎊 Congratulations {player}!\n{runs} runs · {wickets} wickets",
+  "warn_1": "⏳ {player} still thinking… This is cricket!\n⚠️ 10 seconds left!\n{player}, play NOW!",
+  "warn_final": "🚨 <b>FINAL TIME WARNING</b>\n🎯 {player}, this is your last chance to respond.\n⛔ Next miss = -{penalty} runs • Elimination • {ban_minutes}-min Solo ban!",
+  "timeout": "⌛ <b>TIMEOUT — ELIMINATED</b>\n{player} failed to respond twice.\n➖ -{penalty} timeout penalty applied.\n{result_line}\n🔐 Solo access locked for {ban_minutes} minutes in this group.\n🎳 Next eligible player steps in.",
+  "team_intro": "🏆 <b>TEAM MODE SELECTED</b>\n\nWelcome to Omni Cricket Team Mode!\n\nCreate a team match and challenge another team.",
+  "team_host_set": "👑 {host} is the match host!\n\nHost, use /create_lobby to open team registration.",
+  "team_lobby": "🏆 <b>OMNI CRICKET — TEAM REGISTRATION</b>\n━━━━━━━━━━━━━━━━━━\n🔵 <b>TEAM X</b>   👥 Players: {x_count}/{max_players}\n\n🔴 <b>TEAM Y</b>   👥 Players: {y_count}/{max_players}\n━━━━━━━━━━━━━━━━━━\n👑 Host: {host}\n\n📢 Join your preferred team!\n/join_X   /join_Y\n\n{reg_line}",
+  "team_x_intro": "🔵 <b>TEAM X</b> is locked in!\n👥 Squad ({count}):\n{roster}",
+  "team_y_intro": "🔴 <b>TEAM Y</b> is locked in!\n👥 Squad ({count}):\n{roster}",
+  "team_captain": "🏆 <b>CAPTAIN SELECTION</b>\n\nSelect your team captain!\n\n🔵 <b>TEAM X</b>: {cap_x}\n🔴 <b>TEAM Y</b>: {cap_y}",
+  "team_toss": "🏆 <b>THE TOSS!</b>\n\n🔵 Team X Captain: {cap_x}\n🔴 Team Y Captain: {cap_y}\n\nChoose your call!",
+  "team_toss_winner": "🪙 <b>TOSS RESULT!</b>\n\nThe coin landed on <b>{result}</b>!\n\n🏆 {winner} wins the toss!\n{loser} must wait for the decision.\n\n👑 {captain}, choose your decision:",
+  "team_decision": "📣 {winner} chose to <b>{decision}</b> first!\n\n🏏 {bat_team} will bat first.\n⚾ {bowl_team} will bowl first.",
+  "team_openers": "🏏 <b>THE OPENERS ARE READY!</b>\n\nIntroducing our opening partnership!\n\n⚡ Striker: {striker}\n⚡ Non-striker: {non_striker}\n\nTwo players. One mission.\n\nLet's begin the innings!",
+  "team_opening_bowler": "⚾ <b>THE BOWLER IS READY!</b>\n\n🎯 Introducing: {bowler}\n\n🏏 Facing: {striker}\n\nLet's get this match started!",
+  "team_match_begin": "🏆 <b>OMNI CRICKET — MATCH BEGINS!</b>\n\n🔵 TEAM X vs 🔴 TEAM Y\n\n🎯 Overs: {overs}\n\n🏏 Striker: {striker}\n🏏 Non-striker: {non_striker}\n⚾ Bowler: {bowler}\n\nGOOD LUCK BOTH TEAMS!",
+  "team_batting_intro": "🏏 {team} step out to bat!\n👑 Captain: {captain}",
+  "team_bowling_intro": "⚾ {team} take the field!\n👑 Captain: {captain}",
+  "team_delivery": "🏟️ <b>TEAM DELIVERY</b>\n────┈┄┄╌╌╌╌┄┄┈────\n🎯 Bowler {bowler_tag} is bowling to {striker_tag}.\n\n📩 Bowler, check your PM to deliver!\n\nOver {over_ball}",
+  "team_ball_delivered": "⚾ <b>BALL DELIVERED!</b>\n🎯 Over {over_ball}\n\n🏏 Striker {striker_tag}, send your shot (0–6) in the group!\n(0 = dot ball)",
+  "team_run_0": "⚪ <b>DOT BALL</b> — {striker_tag}\n💬 {commentary}",
+  "team_run_1": "🏃 <b>1 run</b> — {striker_tag}\n💬 {commentary}",
+  "team_run_2": "🏃 <b>2 runs</b> — {striker_tag}\n💬 {commentary}",
+  "team_run_3": "🏃 <b>3 runs</b> — {striker_tag}\n💬 {commentary}",
+  "team_run_4": "💥 <b>FOUR!</b> — {striker_tag}\n💬 {commentary}",
+  "team_run_5": "🏃 <b>5 runs</b> — {striker_tag}\n💬 {commentary}",
+  "team_run_6": "🚀 <b>SIX!</b> — {striker_tag}\n💬 {commentary}",
+  "team_out": "☝️ <b>OUT!</b> {striker_tag} is dismissed by {bowler_tag}\n💬 {commentary}\n📊 Final: {s_runs} ({s_balls})",
+  "team_new_batter": "🏏 <b>NEW BATTER ON THE CREASE!</b>\nWelcome {player}!\n💬 {commentary}",
+  "team_new_bowler": "⚾ <b>NEW BOWLER!</b>\n🎯 {player} is ready to bowl!\n🏏 Striker: {striker}\n💬 {commentary}",
+  "team_over_end": "🔔 <b>END OF OVER {over}</b>\n────┈┄┄╌╌╌╌┄┄┈────\n⚾ {bowler}: {figs} (O-M-R-W)\n🏏 This over: {over_runs} runs, {over_wkts} wkts\n📊 {team}: <b>{score}</b> ({overs})\n📈 CRR {crr}\n{extra}\n💬 {commentary}",
+  "team_partnership": "🤝 <b>PARTNERSHIP UPDATE</b>\n\n{b1} &amp; {b2}\n\nRuns: {runs}   Balls: {balls}\n\nPartnership: <b>{runs} ({balls})</b>\n💬 {commentary}",
+  "team_fifty": "🎉 <b>FIFTY!</b> {player} reaches 50!\n💬 {commentary}",
+  "team_century": "💯 <b>CENTURY!</b> {player} reaches 100!\n💬 {commentary}",
+  "team_hattrick": "🎩 <b>HAT-TRICK!</b> {player} takes three in a row!\n💬 {commentary}",
+  "team_w3": "🔥 <b>3-WICKET HAUL</b> for {player}!\n💬 {commentary}",
+  "team_w5": "🔥🔥🔥 <b>5-WICKET HAUL</b> for {player}!\n💬 {commentary}",
+  "team_innings_break": "🏆 <b>INNINGS BREAK</b>\n\n{team}: <b>{score}</b>\n\nOvers: {overs}\n━━━━━━━━━━━━━━━━━━\n\n{chase_team} needs <b>{target}</b> runs to win.\n\nRequired run rate: {rrr}\n\n💬 {commentary}\n\nLET THE CHASE BEGIN!",
+  "team_second_innings": "🔄 <b>SECOND INNINGS</b>\n\n🏏 {bat_team} to bat\n⚾ {bowl_team} to bowl",
+  "team_chase": "🎯 <b>THE CHASE BEGINS!</b>\n\n{bat_team} need <b>{target}</b> runs from {balls} balls.\n\n🏏 Striker: {striker}\n🏏 Non-striker: {non_striker}\n⚾ Bowler: {bowler}",
+  "team_won": "🏆 <b>MATCH WON!</b>\n\n🎉 {winner} win {margin}!\n\n{score_line}\n💬 {commentary}",
+  "team_lost": "💔 {loser} fought hard but fall short. Well played!",
+  "team_tied": "🤝 <b>MATCH TIED!</b>\n\n{score_line}\nWhat a finish!\n💬 {commentary}",
+  "team_scorecard": "📋 <b>FINAL SCORECARD</b>\n{summary}",
+  "team_potm": "🏅 <b>PLAYER OF THE MATCH</b>\n🎊 Congratulations {player}!\n{runs} runs · {wickets} wickets"
+ },
+ "BANK": {
+  "run_0": [
+   "Defended beautifully! No run.",
+   "Dot ball! Tight line and length.",
+   "Nothing doing there — straight to the fielder.",
+   "Watchful batting, no run."
+  ],
+  "run_1": [
+   "Quick single! Excellent running.",
+   "Nudged away for one.",
+   "Worked into the gap, they scamper through.",
+   "A sharp single, good intent."
+  ],
+  "run_2": [
+   "They come back for two!",
+   "Pushed into the gap — two runs!",
+   "Good running, two more on the board."
+  ],
+  "run_3": [
+   "Brilliant placement! Three runs.",
+   "Three! Fielder just can't cut it off.",
+   "Dragged out to the deep — they run three."
+  ],
+  "run_4": [
+   "CRACK! That's a boundary!",
+   "FOUR! Races away to the fence!",
+   "Timed to perfection — four runs!"
+  ],
+  "run_5": [
+   "Excellent running between the wickets! Five runs.",
+   "Five! Overthrow chaos and they take full advantage."
+  ],
+  "run_6": [
+   "THAT'S HUGE! Straight into the stands!",
+   "SIX! Absolutely smashed!",
+   "Maximum! That one has gone miles!"
+  ],
+  "out": [
+   "GONE! The bowler gets the breakthrough!",
+   "OUT! Bowler wins the battle!",
+   "Timber! That's a huge wicket!",
+   "He's found the edge of the mind game — dismissed!"
+  ],
+  "new_batter": [
+   "A new batter walks out to the middle.",
+   "Fresh legs at the crease!",
+   "Here comes the next batter, ready for the challenge."
+  ],
+  "new_bowler": [
+   "A change of bowling!",
+   "New bowler, new plan.",
+   "The ball is tossed to a fresh pair of hands."
+  ],
+  "over_start": [
+   "A new over begins.",
+   "Fresh over, fresh opportunity.",
+   "Over underway — let's see what happens."
+  ],
+  "over_end": [
+   "That's the end of the over.",
+   "Over complete — time to regroup.",
+   "End of the over, the scoreboard ticks along."
+  ],
+  "partnership": [
+   "What a stand this is turning out to be!",
+   "The partnership is flourishing!",
+   "These two are building something special."
+  ],
+  "fifty": [
+   "FIFTY! A superb half-century!",
+   "Raises the bat — 50 up!",
+   "A classy fifty, well earned!"
+  ],
+  "century": [
+   "HUNDRED! A magnificent century!",
+   "100 up! Pure class!",
+   "Century! Take a bow!"
+  ],
+  "hattrick": [
+   "HAT-TRICK! Three in three, unbelievable!",
+   "A HAT-TRICK! History in the making!"
+  ],
+  "haul3": [
+   "Three wickets! A fine spell!",
+   "A three-wicket haul — brilliant bowling!"
+  ],
+  "haul5": [
+   "FIVE WICKETS! A devastating spell!",
+   "A five-for! Unstoppable bowling!"
+  ],
+  "innings_end": [
+   "And that brings the innings to a close.",
+   "The innings is done and dusted."
+  ],
+  "target": [
+   "The target is set — can they chase it down?",
+   "The equation is clear. Game on!"
+  ],
+  "rrr": [
+   "The required rate is climbing!",
+   "The asking rate is under control.",
+   "Pressure building as the required rate shifts."
+  ],
+  "result": [
+   "What a match that was!",
+   "A game to remember!",
+   "That's the final word on this contest."
+  ]
+ }
+}
